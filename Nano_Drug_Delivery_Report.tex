@@ -1,0 +1,230 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.72in, top=0.82in, bottom=0.78in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{caption}
+
+% Color Palette matching the Presentation Theme
+\definecolor{ForestGreen}{HTML}{1C5739}
+\definecolor{MidGreen}{HTML}{3A7D5A}
+\definecolor{SoftMint}{HTML}{E9EDEC}
+\definecolor{Charcoal}{HTML}{1A2C22}
+\definecolor{SlateGray}{HTML}{485A50}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ForestGreen,
+    urlcolor=MidGreen,
+    citecolor=ForestGreen
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ForestGreen}{\textbf{BITS Pilani, K. K. Birla Goa Campus}} \textcolor{SlateGray}{| Paper Review Report}}
+\fancyhead[R]{\small\textcolor{SlateGray}{Ayush Sanger (ID: [withheld])}}
+\fancyfoot[L]{\small\textcolor{SlateGray}{Advancements in Nano-Based Drug Delivery Systems (\textit{RSC Pharm.}, 2026)}}
+\fancyfoot[R]{\small\textcolor{ForestGreen}{\textbf{Page \thepage}}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{ForestGreen}}
+  {\thesection.}{0.5em}{}[\vspace{-0.6em}\textcolor{MidGreen}{\rule{\textwidth}{0.8pt}}]
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{MidGreen}}
+  {\thesubsection}{0.5em}{}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1.8pt, topsep=2.5pt}
+\setlist[enumerate]{leftmargin=1.6em, itemsep=2pt, topsep=2.5pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ==================== HEADER BANNER ====================
+\noindent
+\fcolorbox{ForestGreen}{SoftMint}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\vspace{4pt}
+\begin{minipage}[c]{0.16\textwidth}
+    \centering
+    \includegraphics[width=2.1cm]{figures/bits_pilani_logo.png}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.82\textwidth}
+    {\large\bfseries\textcolor{ForestGreen}{BIRLA INSTITUTE OF TECHNOLOGY AND SCIENCE, PILANI}}\\[2pt]
+    {\normalsize\bfseries\textcolor{MidGreen}{K. K. Birla Goa Campus, Zuarinagar, Goa -- 403726}}\\[4pt]
+    {\Large\bfseries\textcolor{Charcoal}{Technical Review \& Presentation Report:}}\\[2pt]
+    {\normalsize\bfseries\textcolor{ForestGreen}{Advancements in Nano-Based Drug Delivery Systems (NDDS) for Therapeutics: A Comprehensive Review}}\\[4pt]
+    {\small\textcolor{SlateGray}{\textbf{Presented By:} Ayush Sanger \quad|\quad \textbf{Student ID:} [withheld] \quad|\quad \textbf{Date:} October 2026}}\\[1pt]
+    {\small\textcolor{SlateGray}{\textbf{Source Article:} Joicy John, \textit{RSC Pharmaceutics}, 2026, \textbf{3}, 43--59 (\texttt{doi:10.1039/d5pm00179j})}}
+\end{minipage}
+\vspace{4pt}
+\end{minipage}%
+}
+
+\vspace{5pt}
+
+% ==================== SECTION 1: INTRODUCTION ====================
+\section{Introduction \& Rationale for Nano-Based Drug Delivery Systems (NDDS)}
+Conventional drug formulations and natural bioactive compounds frequently fail during clinical translation due to \textbf{in vivo instability, poor aqueous solubility, low bioavailability, premature enzymatic metabolism, lack of target-specific distribution, and dose-limiting systemic toxicity}. \textbf{Nano-based drug delivery systems (NDDS)}---engineered colloidal carriers ranging from \textbf{1 to 1000~nm} (and optimally \textbf{1 to 100~nm})---overcome these limitations through their high surface-area-to-volume ratio, tunable surface chemistry, and ability to traverse tight biological barriers such as the \textbf{blood--brain barrier (BBB)} and leaky tumor vasculature. Furthermore, multifunctional nanocarriers enable \textbf{theranostics}---the simultaneous integration of diagnostic imaging and targeted therapy within a single nanoscale platform (Figure~\ref{fig:diag_multi}a).
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.47\textwidth}
+        \centering
+        \includegraphics[width=\textwidth, height=4.4cm, keepaspectratio]{figures/paper6_fig1_diagnosis_dds.png}
+        \caption*{(a) Fig. 1: NDDS for disease diagnosis \& therapy.}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.50\textwidth}
+        \centering
+        \includegraphics[width=\textwidth, height=4.4cm, keepaspectratio]{figures/paper6_fig3_multifunctional.png}
+        \caption*{(b) Fig. 3: Future multifunctional nanocarriers.}
+    \end{minipage}
+    \caption{Overview of diagnostic and multifunctional nanocarriers reproduced from John (\textit{RSC Pharm.}, 2026).}
+    \label{fig:diag_multi}
+\end{figure}
+
+% ==================== SECTION 2: TYPES OF NDDS ====================
+\section{Classification \& Architecture of Major NDDS Platforms}
+Section 2 and Tables 1 \& 5 of the paper classify ten major nanomaterial platforms based on composition, drug-loading mechanisms, release triggers, and clinical maturity (Table~\ref{tab:ndds_platforms}):
+\begin{enumerate}
+    \item \textbf{Nanoparticles (1--1000 nm):} Solid submicron particles composed of lipids, polymers, metals, or ceramics capable of crossing the BBB and releasing payloads in response to pH, temperature, or enzymes.
+    \item \textbf{Liposomes (50--200 nm):} Spherical vesicles consisting of one or more phospholipid bilayers (\textit{lipos} = fat, \textit{soma} = body) surrounding an aqueous core, encapsulating both hydrophilic and lipophilic drugs. Surface modification via \textbf{PEGylation} (introduced in the 1990s), \textbf{chitosan}, or \textbf{polydopamine} prolongs systemic circulation. Clinical landmarks include \textbf{Doxil\textsuperscript{\textregistered}}, \textbf{AmBisome\textsuperscript{\textregistered}}, and COVID-19 \textbf{mRNA lipid nanoparticle (LNP) vaccines} (Pfizer-BioNTech, Moderna). \textbf{Fusogenic liposomes} are engineered to fuse directly with target cell membranes under specific pH, ionic, or thermal cues.
+    \item \textbf{Solid Lipid Nanoparticles (SLNs, 50--500 nm) \& NLCs:} Developed in the early 1990s from physiological lipids that remain solid at body temperature, avoiding organic solvents. Notable advances include \textbf{ciprofloxacin-loaded SLNs} (prepared via ultrasonic melt emulsification for potent antibacterial action) and \textbf{bromocriptine-loaded SLNs/NLCs (BCR-SLN/NLC)}, which enhance BBB penetration and brain bioavailability for \textbf{Parkinson's disease}.
+    \item \textbf{Dendrimers (5--20 nm):} Globular, hyper-branched 3D macromolecules with narrow polydispersity, internal cavities, and multivalent peripheral groups. \textbf{Polyamidoamine (PAMAM)} dendrimers are synthesized iteratively from an amine core via Michael addition with methyl acrylate followed by amidation with ethylenediamine. Carbon-dot/dendrimer hybrids (\textbf{CDs@PAMAM}, G4--G6) enable concurrent bioimaging and gene transfection.
+    \item \textbf{Polymeric Micelles (10--100 nm):} Self-assembled amphiphilic block copolymers featuring a hydrophobic core and hydrophilic corona (e.g., \textbf{Genexol-PM\textsuperscript{\textregistered}} paclitaxel micelles). Beyond intravenous chemotherapy, \textbf{PBA-CS-VE nanomicelles} provide mucoadhesive ocular delivery with extended preocular retention, and \textbf{$\beta$-casein (bCN) micelles} serve as biocompatible oral carriers.
+    \item \textbf{Polymeric Nanoparticles (10--200 nm) \& Nanocapsules (50--300 nm):} Formulated from biodegradable polymers including \textbf{PLA, PLGA, chitosan, and PEG}. Pairing \textbf{PEG with hydroxyapatite (HAp)} improves bone mechanical toughness and osteoblastic potential. \textbf{PLGA-encapsulated curcumin} doubles oral bioavailability in plasma and CNS tissue compared to free curcumin, while \textbf{docetaxel-loaded polymeric NPs} demonstrate superior cellular uptake and $\mathrm{IC}_{50}$ potency across six human cancer lines (\texttt{U-87 MG, HeLa, C2BBe1, HCT-116, NCI-N87, NCI-H929}).
+    \item \textbf{Gold Nanoparticles (AuNPs, 10--150 nm) \& Carbon Nanotubes (CNTs, 1--100 nm):} AuNPs leverage surface plasmon resonance (SPR) for photothermal therapy and imaging-guided siRNA/doxorubicin delivery; CNTs offer high surface area for membrane penetration but face pulmonary and hepatic accumulation risks.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Synthesis of Major NDDS Platforms: Size, Composition, Triggers, Challenges \& Clinical Status (Tables 1, 3 \& 5).}
+\label{tab:ndds_platforms}
+\renewcommand{\arraystretch}{1.15}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\bfseries\color{ForestGreen}}p{2.2cm} p{1.3cm} p{3.1cm} p{2.3cm} X p{2.6cm}}
+\toprule
+\textbf{NDDS Platform} & \textbf{Size Range} & \textbf{Composition \& Loading} & \textbf{Release Triggers} & \textbf{Key Limitations / Challenges} & \textbf{Clinical Examples} \\
+\midrule
+Liposomes & 50--200 nm & Phospholipid bilayers + aqueous core (hydrophilic \& lipophilic) & pH, temperature, enzymatic & Storage leakage, lipid oxidation, vesicle fusion & FDA-approved: \textbf{Doxil\textsuperscript{\textregistered}}, \textbf{AmBisome\textsuperscript{\textregistered}}, mRNA LNPs \\
+Polymeric NPs & 10--200 nm & Biodegradable PLA, PLGA, Chitosan, PEG matrices & pH, hydrolysis, enzymatic & Burst release, RES clearance, acidic degradation products & Clinical trials: \textbf{BIND-014}, \textbf{CRLX101} \\
+Solid Lipid NPs (SLNs) & 50--500 nm & Solid physiological lipid matrix + surfactants & Temperature, enzymatic & Lower loading vs. polymers, particle aggregation & Clinical trials; \textbf{BCR-SLN}, \textbf{CIP-SLN} \\
+Polymeric Micelles & 10--100 nm & Amphiphilic block copolymers (PEG-PLA) & pH, redox, temperature & Premature dissociation upon blood dilution & Approved/Trials: \textbf{Genexol-PM\textsuperscript{\textregistered}} \\
+Dendrimers & 5--20 nm & Hyper-branched 3D polymers (PAMAM) & pH, enzymatic cleavage & Cationic surface cytotoxicity, high synthesis cost & Preclinical/Clinical: \textbf{PAMAM-MTX} \\
+Nanoemulsions & 20--200 nm & Oil-in-water / water-in-oil + surfactants & Dilution, enzymatic digestion & Thermal/pH sensitivity, poor hydrophilic loading & Marketed: \textbf{Neoral\textsuperscript{\textregistered}}, \textbf{Sandimmune\textsuperscript{\textregistered}} \\
+Nanocapsules & 50--300 nm & Polymer shell around liquid/solid core reservoir & pH, hydrolysis, enzymatic & Limited loading, lack of regulatory standardization & Preclinical: Poly($\varepsilon$-caprolactone) \\
+Gold NPs (AuNPs) & 10--150 nm & Metallic Au core with surface ligands & NIR light (SPR photothermal), pH & Poor biodegradability, long-term organ retention & Early clinical trials: AuNP-siRNA/Dox \\
+Carbon Nanotubes & 1--100 nm & Single/multi-walled carbon cylinders & pH, NIR light, enzymatic & Pulmonary \& hepatic toxicity, organ accumulation & Preclinical oncology \& gene delivery \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==================== SECTION 3: FORMULATION & TARGETING ====================
+\section{Formulation Strategies, Release Kinetics \& Tumor Targeting}
+\subsection{Controlled Release vs. Conventional Systems \& Stimuli-Responsive Triggers}
+Unlike conventional dosage forms that suffer from immediate burst release, fluctuating plasma concentrations, frequent dosing, and poor compliance, \textbf{controlled-release NDDS} (Table 2 of the paper) maintain constant therapeutic blood levels, protect labile drugs from premature metabolism, shift the rate-limiting step from physiological absorption to engineered carrier release, and maximize patient compliance. \textbf{Stimuli-responsive (``smart'') systems} exploit pathological cues---most notably the \textbf{acidic pH of tumor microenvironments}, elevated local temperature, redox gradients, or tumor-specific enzymes---to trigger site-specific payload release while sparing healthy tissues.
+
+\subsection{Passive (EPR Effect) vs. Active Ligand-Mediated Targeting}
+As illustrated in Figure~\ref{fig:targeting_tox}a, tumor targeting operates through two complementary mechanisms:
+\begin{itemize}
+    \item \textbf{Passive Targeting (EPR Effect):} The \textbf{Enhanced Permeability and Retention (EPR) effect} allows nanocarriers to extravasate through leaky tumor vasculature and remain trapped due to impaired lymphatic drainage.
+    \item \textbf{Active Targeting:} Surface functionalization with high-affinity ligands (monoclonal antibodies, peptides, small molecules) binds overexpressed receptors on malignant cells, such as \textbf{HER2-positive breast cancer} and \textbf{EGFR/ALK-mutant non-small cell lung cancer (NSCLC)}, complementing next-generation tyrosine kinase inhibitors (TKIs).
+\end{itemize}
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth, height=4.3cm, keepaspectratio]{figures/paper6_fig4_tumor_targeting.png}
+        \caption*{(a) Fig. 4: Passive (EPR) \& active tumor targeting.}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth, height=4.3cm, keepaspectratio]{figures/paper6_fig5_toxicity_biocompat.png}
+        \caption*{(b) Fig. 5: Biomaterial toxicity \& biocompatibility.}
+    \end{minipage}
+    \caption{Tumor targeting mechanisms and biomaterial safety evaluation reproduced from John (\textit{RSC Pharm.}, 2026).}
+    \label{fig:targeting_tox}
+\end{figure}
+
+% ==================== SECTION 4: CHALLENGES ====================
+\section{Key Translational Challenges in NDDS}
+\begin{enumerate}
+    \item \textbf{Toxicity \& Biocompatibility (Figure~\ref{fig:targeting_tox}b):} Long-term accumulation of nanoparticles or their degradation products in reticuloendothelial system (RES) organs---\textbf{liver, spleen, and kidneys}---can trigger organ toxicity, oxidative stress, complement activation, inflammation, and hypersensitivity reactions.
+    \item \textbf{Scalability \& Manufacturing Reproducibility:} Translating lab-scale formulations to commercial GMP production requires tight batch-to-batch control over particle size, shape, polydispersity, and drug loading at reasonable cost.
+    \item \textbf{Biological Barriers (BBB \& Mucosal Layers):} The \textbf{Blood--Brain Barrier (BBB)}, epithelial mucus layers (lungs, GI tract, eyes), and cellular bilayers restrict macromolecular transport. Engineering solutions include \textbf{receptor-mediated transcytosis} (using transferrin or antibody ligands on brain endothelial cells), biomimetic cell-membrane coatings, and mucoadhesive/cationic surface modifications.
+\end{enumerate}
+
+% ==================== SECTION 5: THERAPEUTIC APPLICATIONS ====================
+\section{Therapeutic Applications: Oncology, Infectious Diseases \& Gene Delivery}
+\subsection{Oncology, Immunotherapy \& Tumor Microenvironment (TME) Modulation}
+Alongside targeted nanochemotherapy, Section 5.1 highlights key advances in contemporary oncology:
+\begin{itemize}
+    \item \textbf{Immune Checkpoint Blockade:} \textbf{Nivolumab (\textit{Opdivo})} and \textbf{Pembrolizumab (\textit{Keytruda})} disrupt checkpoint proteins to restore anti-tumor T-cell immunity.
+    \item \textbf{Blocking TME Monocyte Recruitment Axes:} Tumor cells, mesenchymal stem cells (MSCs secreting CCL2), Th17 cells (IL-17), and cancer-associated fibroblasts (CAFs secreting IL-8) release chemokines (\textbf{CCL2, CCL3, CCL5, CCL20, CSF-1, CSF-2, IL-6, IL-8, IL-34, CXCL12}) that recruit monocytes and polarize them into immunosuppressive \textbf{M2 macrophages}. Current therapies target the \textbf{CSF-1/CSF-1R, CCL2/CCR2, CXCL12/CXCR4, and CCL5/CCR5} signaling axes.
+    \item \textbf{Cellular, Diagnostic \& Targeted Breakthroughs:} \textbf{CAR-T cell therapy} (leukemia/lymphoma), blood-based \textbf{liquid biopsies} (circulating tumor DNA mutation tracking), prophylactic HPV vaccines (\textbf{Cervarix, Gardasil}), and precision kinase inhibitors (\textbf{Selpercatinib} for RET-altered tumors; \textbf{Lenvatinib} for hepatocellular carcinoma).
+\end{itemize}
+
+\subsection{Infectious Diseases, VLP Vaccines \& Gene Delivery (Table~\ref{tab:infectious})}
+Protein nanoparticle vaccines and \textbf{Virus-Like Particle (VLP) vaccines} (Figure 7 of the paper) mimic native viral structures to elicit potent immunity (e.g., against SARS-CoV-2) while eliminating the replication and reversion hazards of traditional live-attenuated vaccines. In parallel, nanocarriers protect and deliver \textbf{DNA, mRNA, and siRNA} directly into target cells for gene therapy.
+
+\begin{table}[htbp]
+\centering
+\caption{Infectious Diseases, NDDS Technologies, and Curable Rates (Table 4 of John, 2026).}
+\label{tab:infectious}
+\renewcommand{\arraystretch}{1.12}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\bfseries\color{ForestGreen}}p{2.8cm} p{2.4cm} p{4.2cm} X}
+\toprule
+\textbf{Infectious Disease} & \textbf{Curable Rate (NDDS)} & \textbf{NDDS Technology Employed} & \textbf{Clinical Mechanism \& Effectiveness} \\
+\midrule
+Bacterial Infections & \textbf{90--95\%} & Silver NPs, Gold NPs, AMPs & Enhances antibiotic penetration, curbs bacterial resistance \\
+Malaria & \textbf{90\%+} (early) & Lipid NPs, nanosuspensions, micelles & Improves drug solubility, targets parasitized erythrocytes \\
+Pneumonia & \textbf{80--90\%} & Nanoparticles, nanoshells, AMPs & Targeted pulmonary antibiotic delivery to infected alveoli \\
+Tuberculosis (MDR-TB) & \textbf{70--90\%} & Liposomes, SLNs, polymeric NPs & Boosts bioavailability \& intracellular macrophage penetration \\
+Fungal Infections & \textbf{70--80\%} & Polymeric NPs, liposomes, nanocomposites & Enhances antifungal solubility and lowers systemic toxicity \\
+Leishmaniasis & \textbf{70--80\%} & Liposomes, polymeric NPs, nano-antimonials & Reduces antimonial toxicity and improves macrophage targeting \\
+Chagas Disease & \textbf{60--80\%} (early) & Controlled-release antiparasitic NPs & Overcomes poor oral absorption and extends half-life \\
+HIV/AIDS \& Hep B/C & Moderate--High & Dendrimers, liposomes, polymeric NPs & Sustained antiviral release and targeted T-cell / hepatocyte uptake \\
+COVID-19, Dengue, Zika & Varies / Under R\&D & LNP mRNA vaccines, nanoemulsions & Enhances vaccine immunogenicity and antiviral stability \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==================== SECTION 6: FUTURE DIRECTIONS & CONCLUSION ====================
+\section{Future Directions, Route Trade-Offs \& Conclusions}
+\begin{itemize}
+    \item \textbf{Personalized Medicine \& Advanced Radiotherapy:} Customizing nanocarriers to patient genetic profiles alongside precision radiation modalities---\textbf{Proton Therapy} (minimizing collateral damage in pediatric and head/neck cancers) and \textbf{Stereotactic Body Radiotherapy (SBRT)}.
+    \item \textbf{Gene Editing \& Multi-Drug Co-Delivery:} Delivering \textbf{CRISPR-Cas} gene editors via liposomes/dendrimers, and co-encapsulating multiple synergistic drugs on a single nanocarrier to overcome resistance in HIV and oncology.
+    \item \textbf{Administration Route Trade-Offs (Table 6 of paper):} Pulmonary delivery requires lower doses but risks throat deposition; Transdermal avoids GI degradation but faces skin enzymes; Intranasal offers rapid onset but risks mucosal irritation; Oral is cost-effective; Intravenous acts rapidly but carries immune-reaction risks; Intramuscular gives uniform absorption (hematoma risk); Subcutaneous allows self-administration (slower absorption).
+    \item \textbf{Overall Conclusion:} \textbf{Liposomes and polymeric nanoparticles} currently lead clinical translation. Bridging the remaining bench-to-bedside gap requires standardized global regulatory frameworks, predictive \textit{in vivo} toxicity models, \textbf{theranostic platforms}, and \textbf{AI/ML-driven nanocarrier design}.
+\end{itemize}
+
+\vspace{2pt}
+\noindent
+\fcolorbox{ForestGreen}{SoftMint}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\vspace{3pt}
+\textbf{\textcolor{ForestGreen}{Quick Viva / Presentation Talking Points for Your Professor:}}\\[3pt]
+\textbullet\ \textbf{Core Advantage of NDDS:} Particles in the 1--100~nm range shift the rate-limiting step from physiological absorption to controlled carrier release, protecting labile drugs and penetrating tight barriers like the BBB (e.g., Bromocriptine-SLNs for Parkinson's).\\[2pt]
+\textbullet\ \textbf{Passive vs.\ Active Targeting:} Passive targeting relies on the EPR effect (leaky tumor vessels + poor lymphatic drainage), whereas active targeting grafts ligands (antibodies/peptides) onto nanocarriers for receptors such as HER2 or EGFR/ALK.\\[2pt]
+\textbullet\ \textbf{Clinical Leaders vs.\ Hurdles:} Liposomes (\textit{Doxil\textsuperscript{\textregistered}}, \textit{AmBisome\textsuperscript{\textregistered}}, mRNA LNPs) and Polymeric NPs (\textit{PLGA, BIND-014}) are clinically furthest ahead, while RES organ accumulation (liver, spleen, kidneys) and GMP batch scalability remain key hurdles.
+\vspace{3pt}
+\end{minipage}%
+}
+
+\end{document}

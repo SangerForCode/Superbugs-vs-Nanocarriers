@@ -1,0 +1,235 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.70in, top=0.80in, bottom=0.75in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{caption}
+
+% Color Palette matching the Presentation Theme
+\definecolor{ForestGreen}{HTML}{1C5739}
+\definecolor{MidGreen}{HTML}{3A7D5A}
+\definecolor{SoftMint}{HTML}{E9EDEC}
+\definecolor{Charcoal}{HTML}{1A2C22}
+\definecolor{SlateGray}{HTML}{485A50}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ForestGreen,
+    urlcolor=MidGreen,
+    citecolor=ForestGreen
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ForestGreen}{\textbf{BITS Pilani, K. K. Birla Goa Campus}} \textcolor{SlateGray}{| Paper Review Report}}
+\fancyhead[R]{\small\textcolor{SlateGray}{Ayush Sanger (ID: [withheld])}}
+\fancyfoot[L]{\small\textcolor{SlateGray}{WHO's BPPL 2017 \& 2024 to Combat Global AMR Crisis (\textit{JAC}, 2025)}}
+\fancyfoot[R]{\small\textcolor{ForestGreen}{\textbf{Page \thepage}}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{ForestGreen}}
+  {\thesection.}{0.5em}{}[\vspace{-0.6em}\textcolor{MidGreen}{\rule{\textwidth}{0.8pt}}]
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{MidGreen}}
+  {\thesubsection}{0.5em}{}
+
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1pt, topsep=1.5pt}
+\setlist[enumerate]{leftmargin=1.6em, itemsep=1.2pt, topsep=1.5pt}
+\setlength{\parskip}{2.2pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ==================== HEADER BANNER ====================
+\noindent
+\fcolorbox{ForestGreen}{SoftMint}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\vspace{4pt}
+\begin{minipage}[c]{0.16\textwidth}
+    \centering
+    \includegraphics[width=2.1cm]{figures/bits_pilani_logo.png}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.82\textwidth}
+    {\large\bfseries\textcolor{ForestGreen}{BIRLA INSTITUTE OF TECHNOLOGY AND SCIENCE, PILANI}}\\[2pt]
+    {\normalsize\bfseries\textcolor{MidGreen}{K. K. Birla Goa Campus, Zuarinagar, Goa -- 403726}}\\[4pt]
+    {\Large\bfseries\textcolor{Charcoal}{Technical Review \& Presentation Report:}}\\[2pt]
+    {\normalsize\bfseries\textcolor{ForestGreen}{World Health Organisation's Bacterial Pathogen Priority List (BPPL) 2017 and BPPL 2024 to Combat Global Antimicrobial Resistance Crisis: ``Challenges and Opportunities''}}\\[4pt]
+    {\small\textcolor{SlateGray}{\textbf{Presented By:} Ayush Sanger \quad|\quad \textbf{Student ID:} [withheld] \quad|\quad \textbf{Date:} October 2026}}\\[1pt]
+    {\small\textcolor{SlateGray}{\textbf{Source Article:} V. H. Krishnaprasad, V. Nayak \& S. Kumar (BITS Pilani, K. K. Birla Goa Campus), \textit{Journal of Antimicrobial Chemotherapy (JAC)}, 2025 (\texttt{doi:10.1093/jac/dkaf167})}}
+\end{minipage}
+\vspace{4pt}
+\end{minipage}%
+}
+
+\vspace{6pt}
+
+% ==================== EXECUTIVE SUMMARY ====================
+\section{Executive Summary \& Core Thesis}
+Antimicrobial resistance (AMR) poses an existential threat to modern medicine, rendering routine bacterial infections increasingly difficult or impossible to treat. Authored by researchers at \textbf{BITS Pilani, K. K. Birla Goa Campus} (V. H. Krishnaprasad, Prof. Vijayashree Nayak, and Prof. Sanjay Kumar), this 2025 \textit{Journal of Antimicrobial Chemotherapy} review evaluates the World Health Organisation's (WHO) strategic efforts to combat AMR. Specifically, it compares the foundational \textbf{WHO Bacterial Pathogen Priority List 2017 (BPPL 2017)} with the updated \textbf{BPPL 2024}, examines global and regional stewardship progress, diagnoses the economic and infrastructural bottlenecks stalling antibiotic discovery, and synthesizes a dual-track solution combining \textbf{nine R\&D-driven scientific strategies} with \textbf{six state policy and regulatory pillars}.
+
+\begin{itemize}
+    \item \textbf{Global Mortality Burden:} Bacterial AMR is associated with approximately \textbf{4.95 million deaths} globally each year, with \textbf{1.27 million deaths directly attributable} to drug-resistant bacterial strains (\textit{Lancet}, 2019 systematic analysis).
+    \item \textbf{Core Imperative:} Drawing a parallel with COVID-19 (``the next pandemic is a matter of when, not if''), the WHO emphasizes that \textit{``this is not the era to wait and watch, but to respond to resolve''} the AMR crisis.
+\end{itemize}
+
+% ==================== SECTION 2: CHRONOLOGICAL OVERVIEW ====================
+\section{Chronological Overview of Antimicrobial Agents in Clinical Practice}
+The clinical history of antibiotics spans three distinct eras, revealing how bacterial evolution has outpaced pharmaceutical innovation:
+\begin{enumerate}
+    \item \textbf{The ``Golden Era'' (1930--1970):} Initiated by the breakthrough discovery of sulfonamides and $\beta$-lactams in the 1930s, this 40-year window yielded nearly all major classes of clinical antibiotics currently in use.
+    \item \textbf{The 30-Year Innovation Void (1970--2000):} Discovery of novel chemical scaffolds declined sharply. Most drugs introduced during this period were structural analogues of existing classes, with rare exceptions such as \textbf{Mupirocin} (launched in 1985), a topical isoleucyl-tRNA synthetase inhibitor for Gram-positive skin infections.
+    \item \textbf{Modern Resurgence \& The Gram-Negative Gap (2000--2024):} Since 2000, long-awaited new antibacterial classes have reached the clinic, including \textbf{Linezolid} (2000), \textbf{Daptomycin} (2003), \textbf{Retapamulin} (2007), \textbf{Fidaxomicin} (2011), \textbf{Bedaquiline} (2012, granted fast-track approval for multidrug-resistant tuberculosis, MDR-TB), \textbf{Lefamulin} (2019), \textbf{Pretomanid} (2019), \textbf{Cefiderocol}, \textbf{Tigecycline}, and \textbf{Gepotidacin} (2023) (Figure~\ref{fig:antibacterials}). However, \textbf{most of these post-2000 innovations target Gram-positive bacteria}, leaving an urgent clinical void against nosocomial (hospital-acquired) multidrug-resistant (MDR) \textbf{Gram-negative pathogens}. Because prophylactic antibiotics are indispensable in surgeries, organ transplants, cancer chemotherapy, and caesarean sections, untreatable nosocomial resistance threatens the foundation of modern hospital care.
+\end{enumerate}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.65\textwidth, height=4.6cm, keepaspectratio]{figures/paper5_fig1_antibacterials.png}
+    \caption{\textbf{Innovative antibacterials launched from 2000 to 2024} (reproduced from Figure 1 of Krishnaprasad et al., 2025), highlighting chemical structures, launch years, mechanisms of action (MOA), and clinical indications across MRSA, VRE, CABP, ABSSSI, and MDR-TB.}
+    \label{fig:antibacterials}
+\end{figure}
+
+% ==================== SECTION 3: WHO BPPL 2017 vs 2024 ====================
+\section{WHO's Efforts: Evolution from BPPL 2017 to BPPL 2024}
+Following its landmark 2014 global report declaring AMR an active worldwide crisis, the WHO released \textbf{BPPL 2017} to guide R\&D prioritization, investment, and infection prevention. BPPL 2017 focused primarily on nosocomial Gram-negative pathogens (\textbf{12 bacterial families}: 10 Gram-negative and 2 Gram-positive). On \textbf{17 May 2024}, WHO published \textbf{BPPL 2024} using an advanced \textbf{Multi-Criteria Decision Analysis (MCDA)} protocol incorporating 2019 global burden estimates, improved surveillance, and rifampicin-resistant tuberculosis data.
+\begin{itemize}
+    \item \textbf{Key Structural Shift:} BPPL 2024 covers \textbf{24 bacterial pathogen--drug combinations across 15 families}, stratified into \textit{Critical}, \textit{High}, and \textit{Medium} priority tiers (Table~\ref{tab:bppl}).
+    \item \textbf{Removals \& Additions:} Five pathogen--antibiotic combinations from BPPL 2017 were removed (including clarithromycin-resistant \textit{H. pylori} and fluoroquinolone-resistant \textit{Campylobacter}), while \textbf{four critical new pathogen--drug combinations were added}:
+    \begin{enumerate}
+        \item \textbf{\textit{Mycobacterium tuberculosis}, rifampicin-resistant} $\rightarrow$ Added to \textbf{Critical Priority}.
+        \item \textbf{Non-typhoidal \textit{Salmonella}, fluoroquinolone-resistant} $\rightarrow$ Added to \textbf{High Priority}.
+        \item \textbf{Group A \textit{Streptococci}, penicillin-resistant} $\rightarrow$ Added to \textbf{Medium Priority}.
+        \item \textbf{\textit{Streptococcus pneumoniae}, macrolide-resistant} $\rightarrow$ Added to \textbf{Medium Priority}.
+    \end{enumerate}
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of WHO Bacterial Pathogen Priority Lists: BPPL 2017 vs. BPPL 2024 (Table 1 of paper).}
+\label{tab:bppl}
+\renewcommand{\arraystretch}{1.18}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\bfseries\color{ForestGreen}}p{2.2cm} X X}
+\toprule
+\textbf{Priority Tier} & \textbf{WHO BPPL 2017 (12 Pathogens)} & \textbf{WHO BPPL 2024 (15 Families / 24 Combinations)} \\
+\midrule
+Critical Priority &
+1. \textit{Acinetobacter baumannii}, carbapenem-R \newline
+2. \textit{Pseudomonas aeruginosa}, carbapenem-R \newline
+3. \textit{Enterobacteriaceae}, carbapenem-R, ESBL-producing &
+1. \textit{Acinetobacter baumannii}, carbapenem-R \newline
+2. \textit{Enterobacterales}, 3rd-gen cephalosporin-R \newline
+3. \textit{Enterobacterales}, carbapenem-R \newline
+4. \textbf{\textit{Mycobacterium tuberculosis}, rifampicin-R (New)} \\
+\midrule
+High Priority &
+1. \textit{Enterococcus faecium}, vancomycin-R (VRE) \newline
+2. \textit{Staphylococcus aureus}, MRSA \& VISA \newline
+3. \textit{Helicobacter pylori}, clarithromycin-R \newline
+4. \textit{Campylobacter} spp., fluoroquinolone-R \newline
+5. \textit{Salmonellae}, fluoroquinolone-R \newline
+6. \textit{Neisseria gonorrhoeae}, cephalosporin-R, FQ-R &
+1. \textit{Salmonella} Typhi, fluoroquinolone-R \newline
+2. \textit{Shigella} spp., fluoroquinolone-R \textit{(Moved up)} \newline
+3. \textit{Enterococcus faecium}, vancomycin-R \newline
+4. \textit{Pseudomonas aeruginosa}, carbapenem-R \textit{(Moved)} \newline
+5. \textbf{Non-typhoidal \textit{Salmonella}, FQ-R (New)} \newline
+6. \textit{Neisseria gonorrhoeae}, 3G cephalosporin/FQ-R \newline
+7. \textit{Staphylococcus aureus}, methicillin-R (MRSA) \\
+\midrule
+Medium Priority &
+1. \textit{Streptococcus pneumoniae}, penicillin-non-susceptible \newline
+2. \textit{Haemophilus influenzae}, ampicillin-R \newline
+3. \textit{Shigella} spp., fluoroquinolone-R &
+1. \textbf{Group A \textit{Streptococci}, penicillin-R (New)} \newline
+2. \textbf{\textit{Streptococcus pneumoniae}, macrolide-R (New)} \newline
+3. \textit{Haemophilus influenzae}, ampicillin-R \newline
+4. Group B \textit{Streptococci}, penicillin-R \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==================== SECTION 4: PROGRESS & CHALLENGES ====================
+\section{Progress Achieved Since 2017 \& Challenges Ahead for BPPL 2024}
+\subsection{Progress Achieved with BPPL 2017 \& Regional Adaptation}
+BPPL 2017 galvanized pharmaceutical R\&D collaborations, improved local-to-global resistance surveillance, and drove the clinical adoption of \textbf{Antibiotic Stewardship Programmes (ASPs)} centered on \textit{``prescribing the right antibiotic at the right dose at the right time for the right duration.''} It also inspired regional priority lists tailored to local epidemiology, including the \textbf{Indian Pathogen Priority List 2021 (IPPL 2021)}, US CDC Priority Pathogens, European ECDC Priority Pathogens, and WHO AFRO lists.
+
+\textbf{India vs. China in Antibiotic Innovation:} Both India and China are among the top 5 global economies, serve as the ``pharmacy of the world,'' and are the largest consumers of antimicrobials across human, veterinary, and agricultural sectors. However, in innovative drug discovery, China contributed \textbf{$\sim$10\% of global new drug launches} and \textbf{7.8\% of the innovation pipeline} in 2018, securing \textbf{6 US FDA approvals}, whereas India secured its first US FDA approval for an indigenous antibiotic only in 2024 (\textbf{Nafithromycin}).
+
+\subsection{Limitations \& Four Key Challenges Ahead for BPPL 2024}
+Beyond its scope limitation of focusing solely on \textit{bacterial} pathogens (omitting fungi, viruses, and parasites), BPPL 2024 faces four major systemic hurdles:
+\begin{enumerate}
+    \item \textbf{Economic Disincentives (``The Final Nail in the Coffin''):} High R\&D costs, stringent regulatory hurdles, high clinical trial failure rates, and low return on investment (ROI) deter pharmaceutical companies. Crucially, the fear that rapid resistance will emerge against any newly approved antibiotic acts as the \textit{``final nail in the coffin''} for commercial antibacterial drug discovery.
+    \item \textbf{Uneven Surveillance in LMICs:} Low- and middle-income countries (LMICs) bear the highest infectious disease burden but lack laboratory infrastructure for robust surveillance, allowing unmonitored resistance to spill over globally.
+    \item \textbf{Inequitable Access \& IP Barriers:} High pricing of intellectual-property (IP)-protected novel antibiotics and supply-chain barriers restrict availability in LMICs where resistant infections are most prevalent.
+    \item \textbf{Fragmented Global Regulation \& Awareness:} Socio-political and economic disparities prevent uniform enforcement of antibiotic regulations across human medicine, livestock, and agriculture.
+\end{enumerate}
+
+% ==================== SECTION 5: DUAL APPROACHES TO COMBAT AMR ====================
+\section{Approaches to Combat AMR: R\&D Innovations and Policy Frameworks}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.50\textwidth, height=3.6cm, keepaspectratio]{figures/paper5_fig2_approaches.png}
+    \caption{\textbf{Multi-dimensional approaches to combat AMR} (Figure 2 of Krishnaprasad et al., 2025), integrating scientific R\&D innovations with global policy, stewardship, and surveillance.}
+    \label{fig:approaches}
+\end{figure}
+
+\subsection{Nine Research \& Development (R\&D)-Driven Strategies}
+To outpace bacterial evolution, researchers are pursuing novel targets (quorum sensing, effector proteins, biofilms) and nine emerging modalities (Figure~\ref{fig:approaches}):
+\begin{enumerate}
+    \item \textbf{Biofilm Disruption:} Bacterial biofilms form a self-produced extracellular polymeric substance (EPS) matrix that blocks antibiotic penetration. While plant-based and small-molecule antibiofilm agents show \textit{in vitro} promise, clinical translation is hindered by the \textbf{polymicrobial nature} of biofilms. Combining multi-mechanism antibiotics coated with EPS-mimicking polysaccharides or quorum-sensing inhibitors offers a path forward.
+    \item \textbf{Nanotechnology \& Drug Repurposing:} Metallic, organic, and carbon-nanotube nanocarriers enhance bacterial membrane permeation, inhibit efflux pumps, and disrupt biofilms, enabling the ``repurposing and repositioning'' of existing or natural-product antimicrobials. Key hurdle: batch-to-batch fabrication and conjugation consistency.
+    \item \textbf{Antibiotic Resistance Breakers (ARBs):} Co-administering resistance-blocking adjuvants restores drug susceptibility---most notably \textbf{$\beta$-lactamase inhibitors} (clavulanic acid, sulbactam, tazobactam) paired with $\beta$-lactams, alongside membrane permeabilisers and efflux pump inhibitors. Key caveat: combined drugs must share matching pharmacokinetic (PK) profiles and clear dual-drug regulatory hurdles.
+    \item \textbf{Antibody--Antibiotic Conjugates (AACs):} Inspired by oncology antibody--drug conjugates (ADCs), AACs use monoclonal antibodies for targeted bacterial delivery with minimal off-target toxicity. Early clinical candidates include \textbf{DSTA4637S} (Genentech/Roche, anti-\textit{S. aureus}) and \textbf{MEDI3902 / gremubamab} (MedImmune/AstraZeneca, anti-\textit{P. aeruginosa}). Challenges include conjugate biodegradability and host immunogenicity.
+    \item \textbf{Rapid Diagnostic Tools (RDTs) \& ASSURED Criteria:} Delayed diagnosis forces clinicians into broad-spectrum empiric prescribing. Culture-based MALDI-TOF requires 2--3 days, while nucleic acid/sequencing RDTs reduce turnaround time (TAT) to 7--10 hours but require expensive equipment. There is an urgent need for \textbf{ASSURED} diagnostics (\textit{Affordable, Sensitive, Specific, User-friendly, Rapid/robust, Equipment-free, Deliverable}), including nanobiosensors and quantum dots.
+    \item \textbf{Bacteriophage Therapy:} Lytic phages bind specific bacterial receptors, self-replicate at the infection site, secrete \textbf{EPS depolymerases} to degrade biofilms, and spare beneficial host microbiota ($\sim$\textbf{90 clinical trials} globally, 41 in the US). Challenges: phage resistance, host immune neutralization, PK, and batch standardization.
+    \item \textbf{Antimicrobial Peptides (AMPs):} Cationic AMPs electrostatically disrupt bacterial membranes and hit multiple targets, slowing resistance evolution ($\sim$\textbf{10 human-origin AMPs in clinical trials}). Last-resort lipopeptides/polymyxins (\textbf{Polymyxin B, Colistin, Daptomycin}) face nephrotoxicity and proteolytic instability, driving next-generation synthetic variants (\textbf{PLG0206, laterocidine}).
+    \item \textbf{CRISPR-Cas System (``A New Dawn''):} Prokaryotic RNA-guided CRISPR-Cas nucleases selectively cleave resistance genes, eliminate \textbf{carbapenem-resistant plasmids}, block horizontal gene transfer (HGT), and reverse resistance. Primary bottleneck: developing efficient \textit{in vivo} delivery vectors.
+    \item \textbf{Probiotics, Microbiota Modulation \& AI/ML:} Probiotics restore healthy microbiome colonization resistance and boost host immunity, while \textbf{Artificial Intelligence (AI) and Machine Learning (ML)} accelerate early resistance prediction and microbiome-targeted interventions.
+\end{enumerate}
+
+\subsection{Six State Policy and Regulatory Pillars (The ``Push Policy'')}
+\begin{enumerate}
+    \item \textbf{Centralized Surveillance \& Real-Time Data Sharing:} Global databases tracking antibiotic consumption and resistance across human, animal, and agricultural sectors.
+    \item \textbf{Controlled Access \& OTC Regulation:} Strict enforcement banning over-the-counter (OTC) antibiotic sales and mandating hospital stewardship.
+    \item \textbf{Infection Prevention, Control (IPC) \& Vaccination:} Stringent nosocomial IPC guidelines and global viral vaccination programmes (e.g., influenza) to curb inappropriate antibacterial use during flu seasons.
+    \item \textbf{Grassroots Public Awareness (WAAW):} Expanding WHO's \textit{World AMR Awareness Week} (Nov 18--24; 2024 theme: \textit{``Preventing Antimicrobial Resistance Together''}) via nationwide campaigns reaching the \textit{``last person of society.''}
+    \item \textbf{Economic Subsidies \& Legislative Penalties:} Rewarding compliant healthcare/agricultural providers with subsidies while imposing legal penalties for non-compliance.
+    \item \textbf{Harmonized Domestic \& Global Frameworks:} Coordinating UN, WHO, and national agencies to build laboratory and stewardship capacity in LMICs.
+\end{enumerate}
+
+% ==================== SECTION 6: CONCLUSIONS & VIVA GUIDE ====================
+\section{Conclusions \& Professor Presentation Guide}
+\textbf{Core Conclusions:} While BPPL 2017 and BPPL 2024 have successfully focused global R\&D and added critical threats like rifampicin-resistant \textit{M. tuberculosis}, future editions must incorporate \textbf{fungi, viruses, and parasites}. Because AMR respects no national borders, international collaboration across researchers, clinicians, and policymakers is non-negotiable. As the authors conclude: \textbf{\textit{``If we don't look, we don't see, and if we don't see, we will respond too late.''}}
+
+\vspace{2pt}
+\noindent
+\fcolorbox{ForestGreen}{SoftMint}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\textbf{\textcolor{ForestGreen}{Quick Viva / Presentation Talking Points for Your Professor:}}
+\begin{itemize}
+    \item \textbf{Why this paper matters locally:} Authored at \textbf{BITS Pilani Goa Campus} (Dept. of Chemistry \& Biological Sciences), it bridges medicinal chemistry (Fig. 1 structures, India's 2024 FDA approval of \textit{Nafithromycin}) with microbiology and global health policy.
+    \item \textbf{What changed in BPPL 2024?} Expanded to 24 pathogen--drug pairs (15 families) via MCDA; elevated Rifampicin-resistant \textit{M. tuberculosis} to Critical Priority and moved \textit{P. aeruginosa} to High Priority.
+    \item \textbf{How do R\&D and Policy connect?} R\&D provides the tools (ASSURED diagnostics, ARBs, AACs, phages, CRISPR, nanotech), while the 6-pillar ``push policy'' protects new drugs from misuse and ensures equitable LMIC access.
+\end{itemize}
+\end{minipage}%
+}
+
+\end{document}

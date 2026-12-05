@@ -1,0 +1,172 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\definecolor{Forest}{HTML}{1C5739}
+\definecolor{MidGreen}{HTML}{3A7D5A}
+\definecolor{Mint}{HTML}{E9EDEC}
+\definecolor{Slate}{HTML}{485A50}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\setlist{nosep,leftmargin=1.2em,topsep=2pt}
+
+\titleformat{\section}{\normalsize\bfseries\color{Forest}}{}{0pt}{}[\vspace{-5pt}\textcolor{MidGreen}{\rule{\linewidth}{0.7pt}}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+\newtcolorbox{keybox}[1]{colback=Mint,colframe=Forest,boxrule=0.6pt,arc=1.5pt,
+  left=5pt,right=5pt,top=4pt,bottom=4pt,fonttitle=\small\bfseries,title={#1}}
+
+\begin{document}
+
+\begin{tcolorbox}[colback=Forest,colframe=Forest,arc=2pt,left=9pt,right=9pt,top=6pt,bottom=6pt]
+\color{white}
+{\LARGE\bfseries Antimicrobial Resistance and Nano-Based Drug Delivery}\\[4pt]
+{\small\textbf{Paper 1} --- Krishnaprasad, Nayak \& Kumar (BITS Pilani, K.~K.~Birla Goa Campus). WHO's Bacterial Priority Pathogens List 2017 and 2024. \textit{J.~Antimicrob.~Chemother.} (2025), DOI: 10.1093/jac/dkaf167\\
+\textbf{Paper 2} --- Joicy John (Kuwait College of Science and Technology). Advancements in nano-based drug delivery systems. \textit{RSC Pharmaceutics} (2026), \textbf{3}, 43--59, DOI: 10.1039/d5pm00179j}\\[5pt]
+{\footnotesize\color{Mint} Two-page summary prepared by Ayush Sanger ([withheld]) $\cdot$ BITS Pilani, K.~K.~Birla Goa Campus}
+\end{tcolorbox}
+
+\vspace{3pt}
+\begin{keybox}{Why these two papers go together}
+\small
+Paper~1 lists \textbf{nanotechnology as the second of nine R\&D strategies} against AMR. Paper~2 is that strategy examined in detail. Paper~2's infectious-disease section covers TB and bacterial infection; Paper~1 calls for \textbf{nanobiosensors and quantum dots} for rapid diagnostics. Both conclude by pointing to AI/ML.
+\end{keybox}
+
+\vspace{2pt}
+\small
+\begin{multicols}{2}
+
+\section{Part A --- The AMR problem}
+\textbf{Scale (Lancet, 2019 burden):} $\sim$\textbf{4.95 million} deaths associated with bacterial AMR annually; \textbf{1.27 million} directly attributable.
+
+\textbf{Why hospitals matter most:} most AMR infections are nosocomial. Surgery, transplants, chemotherapy and caesarean section all depend on prophylactic antibiotics --- resistance there threatens modern hospital medicine itself.
+
+\textbf{Three eras of antibiotics:}
+\begin{itemize}
+    \item \textbf{1930--1970, golden era:} sulfonamides and $\beta$-lactams; most classes still in use were found here.
+    \item \textbf{1970--2000, innovation gap:} mostly analogues. Exception: mupirocin (1985).
+    \item \textbf{2000--2024, partial return:} linezolid (2000), daptomycin (2003), tigecycline (2005), retapamulin (2007), fidaxomicin (2011), bedaquiline (2012, MDR-TB), dalbavancin (2014), lefamulin (2019), cefiderocol (2019), Zevtra/ceftobiprole (2024).
+\end{itemize}
+\textbf{The Gram-negative gap:} most post-2000 agents target Gram-positive bacteria. Cefiderocol is the main exception. The unmet need is Gram-negative.
+
+\section{BPPL 2017 vs BPPL 2024}
+\textbf{2017:} 12 pathogens (10 Gram-negative, 2 Gram-positive); 3 critical / 6 high / 3 medium.\\
+\textbf{2024} (17 May 2024, built with multi-criteria decision analysis): \textbf{15 families, 24 pathogen--drug combinations}; 4 critical / 7 high / 4 medium.
+
+\textbf{Four additions:}
+\begin{itemize}
+    \item \emph{M.~tuberculosis}, rifampicin-R $\rightarrow$ \textbf{Critical}
+    \item Non-typhoidal \emph{Salmonella}, FQ-R $\rightarrow$ High
+    \item Group A streptococci, penicillin-R $\rightarrow$ Medium
+    \item \emph{S.~pneumoniae}, macrolide-R $\rightarrow$ Medium
+\end{itemize}
+Five combinations were removed. Comparing the two lists directly: \emph{H.~pylori} and \emph{Campylobacter} no longer appear; \emph{P.~aeruginosa} moved critical $\rightarrow$ high; \emph{Shigella} moved medium $\rightarrow$ high.
+
+\section{Progress, and what still blocks it}
+\textbf{Achieved since 2017:} redirected R\&D investment; antibiotic stewardship programmes (``right antibiotic, right dose, right time, right duration''); better surveillance; regional lists (IPPL~2021 India, US~CDC, ECDC, WHO~AFRO).
+
+\textbf{India vs China:} in 2018 China produced $\sim$10\% of global new drug launches and 7.8\% of the pipeline, with 6 US FDA approvals. India's first US FDA approval for an indigenous antibiotic came in \textbf{2024 (nafithromycin)}.
+
+\textbf{Four challenges --- note that none is scientific:}
+\begin{enumerate}
+    \item \textbf{Economics.} High cost, regulatory hurdles, low ROI, high trial failure. The fear that resistance will emerge against any new agent is the \textit{``final nail in the coffin''}.
+    \item \textbf{Uneven surveillance} in LMICs, which carry the highest infection burden with the weakest laboratories.
+    \item \textbf{Inequitable access} --- IP-protected antibiotics are costly where they are most needed.
+    \item \textbf{Fragmented regulation and awareness} across human, veterinary and agricultural use.
+\end{enumerate}
+\textbf{Scope limit:} the list covers bacteria only --- fungi, viruses and parasites are excluded.
+
+\section{Nine R\&D strategies (and what blocks each)}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{2.4cm} X@{}}
+\toprule
+Biofilm disruption & Polymicrobial biofilms; disruptors cannot penetrate; in vitro only \\
+Nanotechnology & Fabrication and batch-to-batch consistency \\
+Resistance breakers & $\beta$-lactamase inhibitors work; combinations face PK matching + dual regulation \\
+Antibody--antibiotic conjugates & DSTA4637S, MEDI3902 in early trials; immunogenicity, biodegradability \\
+Rapid diagnostics & MALDI-TOF 2--3 days; NAAT 7--10 h but needs costly kit. Target: \textbf{ASSURED} \\
+Phage therapy & $\sim$90 trials (41 US); phage resistance, PK, batch consistency \\
+Antimicrobial peptides & $\sim$10 human AMPs in trials; instability and toxicity \\
+CRISPR-Cas & Removes carbapenem-R plasmids; delivery vectors are the bottleneck \\
+Probiotics / microbiota & Needs far more clinical evidence \\
+\bottomrule
+\end{tabularx}
+\small
+
+\section{Six policy measures (``push policy'')}
+Centralised surveillance and real-time data sharing $\cdot$ controlled access and OTC regulation $\cdot$ infection prevention and vaccination $\cdot$ public awareness (World AMR Awareness Week, 18--24 Nov; 2024 theme ``Preventing Antimicrobial Resistance Together'') $\cdot$ economic subsidies and legal penalties $\cdot$ harmonised UN/WHO/national frameworks.
+
+\section{Part B --- Why nanocarriers}
+Conventional formulations fail for recurring reasons: in vivo instability, no target specificity, poor absorption, low solubility and bioavailability, dose-limiting toxicity.
+
+Particles of \textbf{1--1000 nm} (optimally 1--100 nm) address these through size, high surface-area-to-volume ratio and tunable surface chemistry --- enabling barrier crossing (BBB, tumour vasculature), stimulus-triggered release, ligand targeting, payload protection, and \textbf{theranostics} (imaging + therapy in one particle).
+
+\section{Nine platforms, and how far each has got}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{2.0cm} p{1.5cm} X@{}}
+\toprule
+Platform & Size & Clinical status \\
+\midrule
+Liposomes & 50--200 nm & \textbf{Several FDA approved} (Doxil, AmBisome, mRNA LNPs) \\
+Polymeric NPs & 10--200 nm & Trials (BIND-014, CRLX101) \\
+Solid lipid NPs & 50--500 nm & Some in trials \\
+Polymeric micelles & 10--100 nm & Trials (Genexol-PM) \\
+Dendrimers & 5--20 nm & Preclinical, some clinical \\
+Nanoemulsions & 20--200 nm & Some marketed (Neoral) \\
+Nanocapsules & 50--300 nm & Preclinical \\
+Gold NPs & 10--150 nm & Preclinical / early phase \\
+Carbon nanotubes & 1--100 nm & Mostly preclinical \\
+\bottomrule
+\end{tabularx}
+\small
+\textbf{Only liposomes and polymeric NPs are genuinely clinically advanced.}
+
+\textbf{Notable examples:} PEGylation (1990s) extends circulation; fusogenic liposomes fuse with membranes on pH/ion/temperature cues; \textbf{ciprofloxacin-loaded SLNs} (antibacterial); \textbf{bromocriptine SLN/NLC} crosses the BBB for Parkinson's; \textbf{PLGA-curcumin} roughly halves the oral dose needed; PAMAM dendrimers; PBA-CS-VE ocular micelles.
+
+\section{Release, targeting, and what blocks translation}
+\textbf{Controlled vs conventional:} constant blood level instead of fluctuating; the rate-limiting step moves from \emph{absorption} to \emph{release from the dosage form}.
+
+\textbf{Stimuli-responsive:} release triggered by tumour acidity, temperature, redox or enzymes.
+
+\textbf{Targeting:} \emph{passive} via the EPR effect (leaky tumour vessels, poor lymphatic drainage) vs \emph{active} via surface ligands (antibodies, peptides) --- the paper notes ligands may lack sufficient affinity and specificity.
+
+\textbf{Three barriers:} (1) toxicity --- accumulation in liver, spleen, kidney, immune activation; (2) scale-up --- consistency in size, shape and loading, cost of GMP manufacture; (3) biological barriers --- BBB, cell membranes, mucus, addressed by receptor-mediated transcytosis and biomimetic coatings.
+
+\end{multicols}
+\normalsize
+
+\vspace{1pt}
+\begin{keybox}{Reading Table 4 of Paper 2 (reported ``cure rates'')}
+\footnotesize
+Reported: bacterial infections 90--95\%; malaria 90\%+; pneumonia 80--90\%; TB 70--90\% (drug-resistant); fungal 70--80\%; leishmaniasis 70--80\%; Chagas 60--80\%; hepatitis B/C moderate--high; HIV/AIDS moderate (not curable); dengue and Zika no cure yet; COVID-19 varies.\\[2pt]
+\textbf{Caveat:} these are \emph{overall treatment outcomes quoted from the cited studies}, not head-to-head comparisons of nanoformulated vs conventional therapy. Several entries are explicitly qualified (``if treated with right antibiotics'', ``with appropriate antibiotics''), which indicates they describe standard therapy. No sample sizes, study designs or comparison baselines are given. Read the table as \emph{which platforms are being applied to which diseases}, not as evidence of benefit from the carrier.
+\end{keybox}
+
+\vspace{2pt}
+\begin{keybox}{What the two papers show when read together}
+\footnotesize
+\textbf{1. The shared obstacle is manufacturing, not science.} Both papers independently name batch-to-batch consistency as the blocking issue. That is a process-engineering and quality-control problem, solved by investment in production capability --- not by laboratory discovery.\\[2pt]
+\textbf{2. Paper 2 calibrates Paper 1.} Paper~1 presents its nine strategies with roughly equal weight. Paper~2 shows nanotechnology is far less mature than that implies: of nine platforms only liposomes are in routine use, and the antibacterial applications (Ag/Au NPs, ciprofloxacin-SLNs) are early-stage.\\[2pt]
+\textbf{3. The nearest-term win may be diagnostic, not therapeutic.} ASSURED-compliant nanobiosensors would cut the empiric broad-spectrum prescribing that drives resistance --- without the toxicity, organ-accumulation and regulatory burden of injecting nanoparticles into patients.\\[2pt]
+\textbf{4. The unanswered question is who pays.} Paper~1 shows antibiotic development fails commercially because effective antibiotics must be held in reserve. A nanoformulation that rescues an existing antibiotic faces exactly the same disincentive. Neither paper addresses this.
+\end{keybox}
+
+\vspace{2pt}
+{\footnotesize\color{Slate}\textbf{Assessment in brief.} \textbf{Paper 1} --- Strengths: the two-track (science + policy) frame is right; Table~1 and the Figure~1 timeline are directly useful; each strategy is given an honest blocker. Limitations: narrative review with no stated search method (25 references); the nine strategies are never ranked by readiness or cost; claims of progress (``significantly improved'', ``to a certain extent'') are unquantified; the five BPPL removals and the MCDA criteria are not explained; policy proposals are uncosted. \textbf{Paper 2} --- Strengths: the summary tables do real work; clinical status is reported honestly; limitations accompany advantages. Limitations: breadth over depth; sections on checkpoint inhibitors, CAR-T, liquid biopsies and proton therapy are not about nanocarriers at all; Table~4 is uncritical; the EPR effect is asserted without noting the debate over how reliably it works in human tumours; regulation is named as a barrier but never analysed; minor slips (PLGA called ``polyethylene glycol''; polymeric NP sizes differ between text and table).}
+
+\end{document}

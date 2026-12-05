@@ -1,0 +1,146 @@
+\documentclass[11pt,a4paper]{report}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+
+% =========================================================================
+% REPORT DETAILS -- edit these lines
+% =========================================================================
+\newcommand{\ReportTitle}{Antimicrobial Resistance and Nano-Based Drug Delivery: A Review of Two Papers}
+\newcommand{\ReportSubtitle}{Krishnaprasad, Nayak \& Kumar, \emph{J. Antimicrob. Chemother.} (2025); John, \emph{RSC Pharmaceutics} (2026)}
+\newcommand{\StudentName}{Ayush Sanger}
+\newcommand{\StudentID}{[withheld]}
+\newcommand{\Discipline}{M.Sc. (Hons.) Chemistry and B.E. Mathematics \& Computing}
+\newcommand{\CourseName}{Reading Course}
+\newcommand{\CourseCode}{BITS F382}
+\newcommand{\Instructor}{Prof.~Sanjay Kumar}
+\newcommand{\Keywords}{antimicrobial resistance, WHO bacterial priority pathogen list, antibiotic discovery, nanomedicine, drug delivery, targeted therapy}
+\newcommand{\ProjectAreas}{Antimicrobial resistance and global health policy; nanomedicine and drug delivery}
+\newcommand{\AcademicYear}{2026--27}
+\newcommand{\SubmissionDate}{\today}
+% =========================================================================
+
+\hypersetup{pdftitle={\ReportTitle}, pdfauthor={\StudentName}}
+
+% Compact chapter headings
+\titleformat{\chapter}[hang]{\Large\bfseries}{\thechapter.}{0.6em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{12pt}
+\titlespacing*{\section}{0pt}{12pt plus 2pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{4pt}
+
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+\setlist{nosep, leftmargin=1.5em, topsep=3pt}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setstretch{1.1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small End-Semester Report}
+\fancyhead[R]{\small \StudentName\ (\StudentID)}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small \thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\begin{document}
+
+% =========================================================================
+% COVER PAGE
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.6cm}
+    {\Large \textbf{AN END-SEMESTER REPORT}\par}
+    \vspace{0.3cm}
+    {\large ON\par}
+    \vspace{0.5cm}
+    {\LARGE \textbf{\ReportTitle}\par}
+    \vspace{0.3cm}
+    {\normalsize \ReportSubtitle\par}
+    \vspace{0.9cm}
+    {\large BY\par}
+    \vspace{0.4cm}
+    \begin{tabular}{@{}l l l@{}}
+        \toprule
+        \textbf{Name of the student} & \textbf{ID No.} & \textbf{Discipline} \\
+        \midrule
+        \StudentName & \StudentID & \parbox[t]{5.6cm}{\Discipline} \\
+        \bottomrule
+    \end{tabular}
+
+    \vspace{1.0cm}
+    {\normalsize Prepared in partial fulfillment of the\par}
+    {\normalsize Course: \textbf{\CourseName}\par}
+    \vspace{0.2cm}
+    {\normalsize \textbf{\CourseCode}\par}
+    \vspace{0.8cm}
+    {\large AT\par}
+    \vspace{0.5cm}
+    \includegraphics[width=3.0cm]{figures/bits_pilani_logo.png}\par
+    \vspace{0.4cm}
+    {\large \textbf{BITS Goa}\par}
+    {\normalsize K K Birla Goa Campus\par}
+    \vspace{0.3cm}
+    {\large \textbf{BIRLA INSTITUTE OF TECHNOLOGY \& SCIENCE, PILANI}\par}
+    \vspace{0.2cm}
+    {\normalsize \AcademicYear\par}
+\end{titlepage}
+
+% =========================================================================
+% INFORMATION PAGE
+% =========================================================================
+\thispagestyle{plain}
+\setcounter{page}{2}
+\begin{center}
+    {\large \textbf{BIRLA INSTITUTE OF TECHNOLOGY \& SCIENCE, PILANI}\par}
+    {\normalsize K K Birla Goa Campus\par}
+\end{center}
+\vspace{0.4cm}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.3cm} X@{}}
+    Date of submission: & \SubmissionDate \\
+    Title of the project: & \ReportTitle \\
+    ID No. and Name: & \StudentID, \StudentName \\
+    Discipline of the student: & \Discipline \\
+    Course: & \CourseName\ (\CourseCode) \\
+    Course Instructor: & \Instructor \\
+    Keywords: & \Keywords \\
+    Project area(s): & \ProjectAreas \\
+\end{tabularx}
+\renewcommand{\arraystretch}{1.0}
+
+\vspace{0.5cm}
+\textbf{Acknowledgments:} I thank \Instructor\ for assigning these papers and for guidance during the course. I also thank the Department and BITS Pilani, K K Birla Goa Campus, for access to the journal literature used in this report.
+
+\input{sections/r1_intro}
+\input{sections/r2_amr_background}
+\input{sections/r3_bppl}
+\input{sections/r4_progress}
+\input{sections/r5_approaches}
+\input{sections/r6_assess1}
+\input{sections/r7_ndds_intro}
+\input{sections/r8_platforms}
+\input{sections/r9_formulation}
+\input{sections/r10_challenges}
+\input{sections/r11_applications}
+\input{sections/r12_assess2}
+\input{sections/r13_link}
+\input{sections/r14_conclusion}
+
+\end{document}
